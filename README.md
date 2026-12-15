@@ -209,8 +209,13 @@ apenas os dados públicos do perfil. O callback `jwt` adiciona o papel do
 usuário ao token e o `session` o expõe na sessão.
 
 A pasta `docs/` contém notas de planejamento antigas (setup com Google OAuth,
-lista de telas planejadas) que **não** refletem o código atual.
+lista de telas planejadas) que **não** refletem o código atual. O motor de prática
+proposto (notação própria, linha do tempo com repetições e mapa de andamento,
+sessões com replay determinístico) está descrito em
+[docs/practice-engine.md](docs/practice-engine.md) e **ainda não foi implementado**.
 
 ## Licença
 
-[MIT](./LICENSE)
+[MIT](./LICENSE). Componentes e materiais de terceiros (shadcn/ui, template do
+create-next-app, fontes Geist) estão listados em
+[THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).
