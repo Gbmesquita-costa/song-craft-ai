@@ -1,5 +1,7 @@
 # 📁 Estrutura de Documentação - SongCraft AI
 
+> **Nota de planejamento antigo.** Este documento descreve ideias iniciais e **não** reflete o código atual (por exemplo, não há login com Google, Magenta.js, Stripe, Vercel Blob nem Sentry integrados). O estado real do projeto está no [README](../README.md).
+
 ## 🗂️ **Organização da Pasta /docs**
 
 ```
@@ -42,7 +44,7 @@ docs/
 │                                             │
 │  [▶️ Começar Grátis]  [📺 Ver Demo]        │
 │                                             │
-│  ⭐⭐⭐⭐⭐ 1.000+ músicos aprendendo      │
+│  🎵 Código aberto, afinador em tempo real │
 │                                             │
 ├─────────────────────────────────────────────┤
 │  🤖 TRANSCRIÇÃO → 🎹 TUTORIAL → 📊 PROGRESSO │
@@ -68,7 +70,7 @@ docs/
 
 ```
 ┌─ SIDEBAR ─┬─────── MAIN CONTENT ──────────┐
-│ 🎵 SongCraft │  👋 Bem-vindo, João!           │
+│ 🎵 SongCraft │  👋 Bem-vindo!                 │
 │           │                              │
 │ 🏠 Dashboard │  ⚡ AÇÕES RÁPIDAS             │
 │ ➕ Transcrever │  ┌──────┬──────┬──────┐      │
@@ -78,15 +80,15 @@ docs/
 │ ⚙️ Config.   │                              │
 │           │  📊 ESTATÍSTICAS SEMANAIS      │
 │───────────│  ┌─────┬─────┬─────┬─────┐    │
-│ 👤 João    │  │245m │ 87% │ 5🔥 │ 3🎵 │    │
+│ 👤 Usuário │  │245m │ 87% │ 5🔥 │ 3🎵 │    │
 │ 💼 Pro     │  │Tempo│Prec.│Seq. │Mús. │    │
 └───────────┤  └─────┴─────┴─────┴─────┘    │
             │                              │
             │  🎵 MÚSICAS RECENTES          │
             │  ┌────────────────────────┐   │
-            │  │ 🎹 All of Me - 87% ▶️  │   │
-            │  │ 🎸 Perfect - 34% ▶️     │   │
-            │  │ 🎹 Imagine - 100% ✅    │   │
+            │  │ 🎹 Luz do Entardecer - 87% ▶️  │   │
+            │  │ 🎸 Caminho de Volta - 34% ▶️     │   │
+            │  │ 🎹 Valsa da Chuva - 100% ✅    │   │
             │  └────────────────────────┘   │
             │                              │
             │  🏆 META SEMANAL: 245/300min │
@@ -132,7 +134,7 @@ docs/
 ### **4. Practice Interface (`practice.png`)**
 
 ```
-┌─── PRACTICE MODE: All of Me ────────────────┐
+┌─── PRACTICE MODE: Luz do Entardecer ────────────────┐
 │ ← Voltar  ⏱️2:34  🎯87%  ⚡5    [⚙️Settings] │
 ├─────────────────────────────────────────────┤
 │  📊 PROGRESSO: Seção 2/6 - Verso 1         │
@@ -221,8 +223,8 @@ docs/
 │  │     [👤]                            │   │
 │  │  Alterar Foto                       │   │
 │  │                                     │   │
-│  │  Nome: [João Silva]                 │   │
-│  │  Email: [joao@email.com]            │   │
+│  │  Nome: [Usuário]                    │   │
+│  │  Email: [voce@example.com]          │   │
 │  └─────────────────────────────────────┘   │
 │                                             │
 │  🎹 INSTRUMENTOS                           │

@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 
 import { Button } from "@/components/ui/button";
-import { Play, Upload, Star, Users, Clock, Music, X } from "lucide-react";
+import { Play, Upload, Star, Code, Clock, Mic, Music, X } from "lucide-react";
 
 import { motion } from "framer-motion";
 
@@ -152,19 +152,16 @@ const Hero = () => {
               lg:justify-start space-x-6 text-sm text-gray-500"
             >
               <div className="flex items-center">
-                <Users className="w-4 h-4 mr-1" />
-                <span>1.000+ músicos</span>
+                <Code className="w-4 h-4 mr-1" />
+                <span>Código aberto</span>
               </div>
               <div className="flex items-center">
                 <Clock className="w-4 h-4 mr-1" />
                 <span>Setup em 30s</span>
               </div>
               <div className="flex items-center">
-                <Star
-                  className="w-4 h-4 mr-1 
-                  text-yellow-400 fill-current"
-                />
-                <span>4.9/5 avaliação</span>
+                <Mic className="w-4 h-4 mr-1" />
+                <span>Afinador em tempo real</span>
               </div>
             </motion.div>
           </motion.div>
@@ -198,17 +195,17 @@ const Hero = () => {
                     Upload de Música
                   </h3>
                   <p className="text-gray-600 text-sm mb-4">
-                    Arraste qualquer arquivo MP3 ou cole link do YouTube
+                    Arraste um arquivo de áudio (MP3, WAV, M4A, OGG)
                   </p>
                   <div
                     className="bg-white rounded-lg p-4 
                     border-2 border-dashed border-gray-300"
                   >
                     <div className="text-purple-600 font-medium">
-                      all-of-me.mp3
+                      luz-do-entardecer.mp3
                     </div>
                     <div className="text-xs text-gray-500 mt-1">
-                      3.2 MB • 4:28
+                      3.2 MB • 4:02
                     </div>
                   </div>
                 </div>

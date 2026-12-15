@@ -15,7 +15,7 @@ progresso.
 
 | Área | Situação |
 | --- | --- |
-| Landing page (`/`) | Implementada (conteúdo estático: hero, features, preços, depoimentos de exemplo) |
+| Landing page (`/`) | Implementada (conteúdo estático: hero, demo, features, preços, CTA) |
 | Cadastro (`/signup`) | Implementado: validação com Zod, senha com bcrypt, usuário salvo no Postgres via Prisma |
 | Login (`/signin`) | Implementado: Auth.js (NextAuth v5) com provider Credentials e sessão JWT |
 | Logout | Implementado (server action) |
@@ -28,7 +28,7 @@ progresso.
 | Afinador (Modo Prática) | **Implementado**: microfone via Web Audio API e detecção de notas (YIN) no navegador; veja [Afinador](#afinador-em-tempo-real) |
 | Resto do Modo Prática | **Protótipo de UI** (partitura, player, seções, metas e estatísticas usam dados fixos) |
 | Pagamentos | **Não implementado** (o pacote `stripe` está nas dependências, mas não é usado) |
-| Login social (Google etc.) | **Não implementado** (os botões do Google aparecem nas telas de auth, mas não fazem nada) |
+| Login social | **Não implementado** (só login com e-mail e senha) |
 | Lint | ESLint 10 com flat config (`eslint.config.mjs`, regras do `eslint-config-next`) |
 | Testes automatizados | Vitest (unitários) e Playwright (e2e no Chromium); veja [Testes](#testes) |
 | CI/CD | GitHub Actions: checks em todo push/PR para `main` e `staging`; deploy na Vercel **configurado, mas só roda quando os secrets da Vercel existirem**; veja [CI/CD](#cicd) |
@@ -209,8 +209,13 @@ apenas os dados públicos do perfil. O callback `jwt` adiciona o papel do
 usuário ao token e o `session` o expõe na sessão.
 
 A pasta `docs/` contém notas de planejamento antigas (setup com Google OAuth,
-lista de telas planejadas) que **não** refletem o código atual.
+lista de telas planejadas) que **não** refletem o código atual. O motor de prática
+proposto (notação própria, linha do tempo com repetições e mapa de andamento,
+sessões com replay determinístico) está descrito em
+[docs/practice-engine.md](docs/practice-engine.md) e **ainda não foi implementado**.
 
 ## Licença
 
-[MIT](./LICENSE)
+[MIT](./LICENSE). Componentes e materiais de terceiros (shadcn/ui, template do
+create-next-app, fontes Geist) estão listados em
+[THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md).

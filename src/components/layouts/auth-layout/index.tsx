@@ -1,5 +1,3 @@
-import { Star } from "lucide-react";
-
 interface AuthLayoutProps {
   children: React.ReactNode;
 }
@@ -26,23 +24,8 @@ const AuthLayout = ({ children }: AuthLayoutProps) => {
           justify-center p-12 mx-auto"
         >
           <div className="max-w-md text-white space-y-6">
-            <div className="text-center">
-              <div
-                className="flex items-center 
-                justify-center space-x-1 mb-4"
-              >
-                {[1, 2, 3, 4, 5].map((star) => (
-                  <Star key={star} className="w-5 h-5 fill-current" />
-                ))}
-              </div>
-              <p className="text-sm opacity-90">
-                Avaliado como <strong>5 estrelas</strong> por mais de 1.000
-                músicos
-              </p>
-            </div>
-
             <h2 className="text-3xl font-bold text-center">
-              Junte-se a milhares de músicos
+              Seu repertório, seu ritmo
             </h2>
 
             <div className="space-y-3">

@@ -47,8 +47,8 @@ import {
 import toast from "react-hot-toast";
 
 const mockUser = {
-  name: "João Silva",
-  email: "joao@email.com",
+  name: "Usuário Exemplo",
+  email: "usuario@example.com",
   avatar: "👨‍💻",
   plan: "Pro",
   planExpiry: "2024-02-22",

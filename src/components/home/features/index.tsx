@@ -113,7 +113,7 @@ const Features = () => {
     {
       icon: Award,
       title: "Qualidade Premium",
-      description: "Modelos de IA treinados com milhares de músicas",
+      description: "Interface pensada para o estudo diário",
     },
     {
       icon: Music,

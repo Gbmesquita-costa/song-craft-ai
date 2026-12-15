@@ -6,7 +6,6 @@ import { Demo } from "@/components/home/demo";
 import { ProblemSolution } from "@/components/home/problem-solution";
 import { Features } from "@/components/home/features";
 
-import { Testimonials } from "@/components/home/testimonials";
 import { Pricing } from "@/components/home/pricing";
 
 import { CTA } from "@/components/home/cta";
@@ -21,7 +20,6 @@ const Home = () => {
         <Demo />
         <ProblemSolution />
         <Features />
-        <Testimonials />
         <Pricing />
         <CTA />
       </main>

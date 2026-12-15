@@ -33,8 +33,8 @@ const mockData = {
   recentSongs: [
     {
       id: 1,
-      title: "All of Me",
-      artist: "John Legend",
+      title: "Luz do Entardecer",
+      artist: "Trio Aurora",
       progress: 87,
       lastPracticed: "2h atrás",
       difficulty: "intermediate",
@@ -42,8 +42,8 @@ const mockData = {
     },
     {
       id: 2,
-      title: "Perfect",
-      artist: "Ed Sheeran",
+      title: "Caminho de Volta",
+      artist: "Banda Horizonte",
       progress: 34,
       lastPracticed: "1 dia atrás",
       difficulty: "beginner",
@@ -51,8 +51,8 @@ const mockData = {
     },
     {
       id: 3,
-      title: "Imagine",
-      artist: "John Lennon",
+      title: "Valsa da Chuva",
+      artist: "Coral Maré Alta",
       progress: 100,
       lastPracticed: "3 dias atrás",
       difficulty: "intermediate",
@@ -85,7 +85,7 @@ const AdminDashboard = () => {
       {/* Welcome Header */}
       <div>
         <h1 className="text-3xl font-bold text-gray-900">
-          👋 Bem-vindo de volta, João!
+          👋 Bem-vindo de volta!
         </h1>
         <p className="mt-2 text-gray-600">
           Continue sua jornada musical de onde parou
@@ -129,7 +129,7 @@ const AdminDashboard = () => {
               </div>
               <div>
                 <h3 className="font-semibold">Continuar Prática</h3>
-                <p className="text-sm text-gray-600">All of Me - 87%</p>
+                <p className="text-sm text-gray-600">Luz do Entardecer - 87%</p>
               </div>
             </CardContent>
           </Card>

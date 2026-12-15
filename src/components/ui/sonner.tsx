@@ -1,4 +1,6 @@
 "use client"
+// Based on shadcn/ui (https://ui.shadcn.com), MIT License, Copyright (c) 2023 shadcn.
+// See THIRD_PARTY_NOTICES.md.
 
 import { useTheme } from "next-themes"
 import { Toaster as Sonner, ToasterProps } from "sonner"

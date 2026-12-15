@@ -25,8 +25,8 @@ const Demo = () => {
         >
           <Music className="w-12 h-12 text-gray-400 mx-auto mb-4" />
           <div className="text-center">
-            <div className="font-medium text-gray-900">all-of-me.mp3</div>
-            <div className="text-sm text-gray-500">John Legend • 4:28</div>
+            <div className="font-medium text-gray-900">luz-do-entardecer.mp3</div>
+            <div className="text-sm text-gray-500">Trio Aurora • 4:02</div>
           </div>
         </div>
       ),
