@@ -85,7 +85,7 @@ const AdminDashboard = () => {
       {/* Welcome Header */}
       <div>
         <h1 className="text-3xl font-bold text-gray-900">
-          👋 Bem-vindo de volta, João!
+          👋 Bem-vindo de volta!
         </h1>
         <p className="mt-2 text-gray-600">
           Continue sua jornada musical de onde parou

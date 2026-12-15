@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 
 import { Button } from "@/components/ui/button";
-import { Play, Upload, Star, Users, Clock, Music, X } from "lucide-react";
+import { Play, Upload, Star, Code, Clock, Mic, Music, X } from "lucide-react";
 
 import { motion } from "framer-motion";
 
@@ -152,19 +152,16 @@ const Hero = () => {
               lg:justify-start space-x-6 text-sm text-gray-500"
             >
               <div className="flex items-center">
-                <Users className="w-4 h-4 mr-1" />
-                <span>1.000+ músicos</span>
+                <Code className="w-4 h-4 mr-1" />
+                <span>Código aberto</span>
               </div>
               <div className="flex items-center">
                 <Clock className="w-4 h-4 mr-1" />
                 <span>Setup em 30s</span>
               </div>
               <div className="flex items-center">
-                <Star
-                  className="w-4 h-4 mr-1 
-                  text-yellow-400 fill-current"
-                />
-                <span>4.9/5 avaliação</span>
+                <Mic className="w-4 h-4 mr-1" />
+                <span>Afinador em tempo real</span>
               </div>
             </motion.div>
           </motion.div>

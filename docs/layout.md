@@ -42,7 +42,7 @@ docs/
 │                                             │
 │  [▶️ Começar Grátis]  [📺 Ver Demo]        │
 │                                             │
-│  ⭐⭐⭐⭐⭐ 1.000+ músicos aprendendo      │
+│  🎵 Código aberto, afinador em tempo real │
 │                                             │
 ├─────────────────────────────────────────────┤
 │  🤖 TRANSCRIÇÃO → 🎹 TUTORIAL → 📊 PROGRESSO │
@@ -68,7 +68,7 @@ docs/
 
 ```
 ┌─ SIDEBAR ─┬─────── MAIN CONTENT ──────────┐
-│ 🎵 SongCraft │  👋 Bem-vindo, João!           │
+│ 🎵 SongCraft │  👋 Bem-vindo!                 │
 │           │                              │
 │ 🏠 Dashboard │  ⚡ AÇÕES RÁPIDAS             │
 │ ➕ Transcrever │  ┌──────┬──────┬──────┐      │
@@ -78,7 +78,7 @@ docs/
 │ ⚙️ Config.   │                              │
 │           │  📊 ESTATÍSTICAS SEMANAIS      │
 │───────────│  ┌─────┬─────┬─────┬─────┐    │
-│ 👤 João    │  │245m │ 87% │ 5🔥 │ 3🎵 │    │
+│ 👤 Usuário │  │245m │ 87% │ 5🔥 │ 3🎵 │    │
 │ 💼 Pro     │  │Tempo│Prec.│Seq. │Mús. │    │
 └───────────┤  └─────┴─────┴─────┴─────┘    │
             │                              │
@@ -221,8 +221,8 @@ docs/
 │  │     [👤]                            │   │
 │  │  Alterar Foto                       │   │
 │  │                                     │   │
-│  │  Nome: [João Silva]                 │   │
-│  │  Email: [joao@email.com]            │   │
+│  │  Nome: [Usuário]                    │   │
+│  │  Email: [voce@example.com]          │   │
 │  └─────────────────────────────────────┘   │
 │                                             │
 │  🎹 INSTRUMENTOS                           │

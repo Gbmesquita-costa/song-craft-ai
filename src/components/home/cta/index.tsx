@@ -21,8 +21,7 @@ const CTA = () => {
           Pronto para transformar sua música favorita em aprendizado?
         </h2>
         <p className="text-xl text-white/90 mb-8">
-          Junte-se a milhares de músicos que já descobriram uma nova forma de
-          aprender
+          Organize seu repertório e pratique cada trecho no seu ritmo.
         </p>
         <div
           className="flex flex-col sm:flex-row 
