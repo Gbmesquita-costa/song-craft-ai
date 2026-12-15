@@ -33,12 +33,12 @@ import {
 
 const mockSong = {
   id: 1,
-  title: "All of Me",
-  artist: "John Legend",
+  title: "Luz do Entardecer",
+  artist: "Trio Aurora",
   progress: 87,
   difficulty: "intermediate",
   instrument: "piano",
-  duration: 268, // seconds
+  duration: 242, // seconds
   sections: [
     {
       id: 1,

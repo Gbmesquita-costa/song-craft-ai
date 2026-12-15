@@ -205,10 +205,10 @@ const Hero = () => {
                     border-2 border-dashed border-gray-300"
                   >
                     <div className="text-purple-600 font-medium">
-                      all-of-me.mp3
+                      luz-do-entardecer.mp3
                     </div>
                     <div className="text-xs text-gray-500 mt-1">
-                      3.2 MB • 4:28
+                      3.2 MB • 4:02
                     </div>
                   </div>
                 </div>

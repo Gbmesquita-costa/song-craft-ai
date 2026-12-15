@@ -265,8 +265,8 @@ Get all user songs
 [
   {
     "id": "song-id",
-    "title": "All of Me",
-    "artist": "John Legend",
+    "title": "Luz do Entardecer",
+    "artist": "Trio Aurora",
     "difficulty": "INTERMEDIATE",
     "progress": 87,
     "createdAt": "2024-01-15T10:30:00Z"
@@ -805,8 +805,8 @@ describe("useSongs", () => {
  * @example
  * ```typescript
  * const song = await createSong({
- *   title: "All of Me",
- *   artist: "John Legend",
+ *   title: "Luz do Entardecer",
+ *   artist: "Trio Aurora",
  *   transcriptionData: {...}
  * });
  * ```

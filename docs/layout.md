@@ -84,9 +84,9 @@ docs/
             │                              │
             │  🎵 MÚSICAS RECENTES          │
             │  ┌────────────────────────┐   │
-            │  │ 🎹 All of Me - 87% ▶️  │   │
-            │  │ 🎸 Perfect - 34% ▶️     │   │
-            │  │ 🎹 Imagine - 100% ✅    │   │
+            │  │ 🎹 Luz do Entardecer - 87% ▶️  │   │
+            │  │ 🎸 Caminho de Volta - 34% ▶️     │   │
+            │  │ 🎹 Valsa da Chuva - 100% ✅    │   │
             │  └────────────────────────┘   │
             │                              │
             │  🏆 META SEMANAL: 245/300min │
@@ -132,7 +132,7 @@ docs/
 ### **4. Practice Interface (`practice.png`)**
 
 ```
-┌─── PRACTICE MODE: All of Me ────────────────┐
+┌─── PRACTICE MODE: Luz do Entardecer ────────────────┐
 │ ← Voltar  ⏱️2:34  🎯87%  ⚡5    [⚙️Settings] │
 ├─────────────────────────────────────────────┤
 │  📊 PROGRESSO: Seção 2/6 - Verso 1         │

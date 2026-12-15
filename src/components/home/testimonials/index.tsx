@@ -12,7 +12,7 @@ const Testimonials = () => {
       role: "Pianista Iniciante",
       avatar: "👨‍💼",
       rating: 5,
-      text: 'Finalmente consegui tocar "Bohemian Rhapsody"! O SongCraft AI transformou uma música impossível em algo que consigo aprender gradualmente. O sistema de níveis é genial.',
+      text: 'Finalmente consegui tocar minha música favorita! O SongCraft AI transformou uma música impossível em algo que consigo aprender gradualmente. O sistema de níveis é genial.',
       highlight: "Sistema de níveis é genial",
     },
     {
