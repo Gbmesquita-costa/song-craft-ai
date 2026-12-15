@@ -15,7 +15,7 @@ progresso.
 
 | Área | Situação |
 | --- | --- |
-| Landing page (`/`) | Implementada (conteúdo estático: hero, features, preços, depoimentos de exemplo) |
+| Landing page (`/`) | Implementada (conteúdo estático: hero, demo, features, preços, CTA) |
 | Cadastro (`/signup`) | Implementado: validação com Zod, senha com bcrypt, usuário salvo no Postgres via Prisma |
 | Login (`/signin`) | Implementado: Auth.js (NextAuth v5) com provider Credentials e sessão JWT |
 | Logout | Implementado (server action) |

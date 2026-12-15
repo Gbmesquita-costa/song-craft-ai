@@ -53,17 +53,19 @@ meter 4/4
 tempo q=80
 segno
 |: A4 q C5 q E5 q A5 q | 3:2{ G5 e F5 e E5 e } D5 q~ D5 h |
-[1. C5 w :| [2. B4 h tocoda E4 h |
+[1. C5 w :| [2. B4 h E4 h tocoda |
 tempo q=80 -> q=100 over 4 bars
-| A4 w | ... |
+| A4 w | G4 w | F4 w | E4 w |
 ds al coda
 coda | A4 w ||
 ```
 
 ## How it is checked
 
-All checks run with `yarn test` (Vitest) without a database, browser or audio
-device, except the Postgres replay tests, which use the local database.
+All engine checks run with `yarn test` (Vitest) without a database, browser or
+audio device. The tests of the Postgres event store run under a separate
+script (`yarn test:db`) against the local database, so `yarn test` stays
+database-free.
 
 - **Reference outputs (golden files).** `fixtures/*.scn` scores, each with a
   hand-written expected timeline (`*.timeline.json`: bar occurrences, passes,

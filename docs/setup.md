@@ -20,7 +20,7 @@
 
 ```bash
 git clone https://github.com/Gbmesquita-costa/song-craft-ai.git
-cd songcraft-ai
+cd song-craft-ai
 npm install
 ```
 ````
