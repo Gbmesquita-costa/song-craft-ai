@@ -1,5 +1,8 @@
 "use client";
 
+// Based on shadcn/ui (https://ui.shadcn.com), MIT License, Copyright (c) 2023 shadcn.
+// See THIRD_PARTY_NOTICES.md.
+
 import * as React from "react";
 import * as ProgressPrimitive from "@radix-ui/react-progress";
 
