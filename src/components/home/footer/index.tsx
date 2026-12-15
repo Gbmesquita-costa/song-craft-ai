@@ -25,10 +25,14 @@ const Footer = () => {
     {
       title: "Legal",
       links: [
-        { label: "Privacidade", href: "/privacy" },
-        { label: "Termos", href: "/terms" },
-        { label: "Cookies", href: "/cookies" },
-        { label: "Licenças", href: "/licenses" },
+        {
+          label: "Licença (MIT)",
+          href: "https://github.com/Gbmesquita-costa/song-craft-ai/blob/main/LICENSE",
+        },
+        {
+          label: "Avisos de terceiros",
+          href: "https://github.com/Gbmesquita-costa/song-craft-ai/blob/main/THIRD_PARTY_NOTICES.md",
+        },
       ],
     },
   ];
@@ -51,18 +55,6 @@ const Footer = () => {
             <p className="text-gray-400">
               Transformando o aprendizado musical com IA avançada.
             </p>
-            <div className="flex space-x-4">
-              {["Twitter", "YouTube", "Instagram"].map((platform) => (
-                <Link
-                  key={platform}
-                  href="#"
-                  className="text-gray-400 
-                  hover:text-white transition-colors"
-                >
-                  {platform}
-                </Link>
-              ))}
-            </div>
           </div>
 
           {/* Footer Sections */}
@@ -91,7 +83,7 @@ const Footer = () => {
           mt-8 pt-8 text-center text-gray-400"
         >
           <p>
-            &copy; {currentYear} SongCraft AI. Todos os direitos reservados.
+            &copy; {currentYear} SongCraft AI. Código aberto sob a licença MIT.
           </p>
         </div>
       </div>

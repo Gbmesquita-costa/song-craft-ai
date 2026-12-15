@@ -3,7 +3,7 @@
 SongCraft AI is released under the MIT License (see [LICENSE](LICENSE)). It
 includes or is derived from the third-party material listed below, each used
 under its own license. Packages installed from npm (Next.js, React, Radix UI,
-lucide-react, react-icons, Auth.js, Prisma, etc.) are not copied into this
+lucide-react, Auth.js, Prisma, etc.) are not copied into this
 repository; each one ships its own license file in `node_modules`.
 
 ## shadcn/ui

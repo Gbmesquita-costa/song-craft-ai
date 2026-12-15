@@ -80,7 +80,7 @@ const DashboardTranscribe = () => {
   const supportedFormats = [
     { ext: "MP3", desc: "Formato mais comum" },
     { ext: "WAV", desc: "Alta qualidade" },
-    { ext: "M4A", desc: "Apple/iTunes" },
+    { ext: "M4A", desc: "AAC / MPEG-4 Audio" },
     { ext: "OGG", desc: "Open source" },
   ];
 

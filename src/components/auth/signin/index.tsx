@@ -14,7 +14,6 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
-import { Separator } from "@/components/ui/separator";
 import {
   Music,
   Mail,
@@ -25,7 +24,6 @@ import {
   Lock,
   Send,
 } from "lucide-react";
-import { FcGoogle } from "react-icons/fc";
 
 import Link from "next/link";
 import { SignInFormContainerProps, SignInFormState } from "./dto";
@@ -67,33 +65,6 @@ const SignInContainer = ({ state, isPending }: SignInFormContainerProps) => {
 
   return (
     <div className="space-y-4">
-      {/* Google Sign In */}
-      <Button
-        type="button"
-        className="w-full h-11"
-        variant="outline"
-        disabled={isPending}
-      >
-        {false ? (
-          <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-        ) : (
-          <FcGoogle className="mr-2 h-4 w-4" />
-        )}
-        {false ? "Conectando..." : "Continuar com Google"}
-      </Button>
-
-      {/* Divider */}
-      <div className="relative">
-        <div className="absolute inset-0 flex items-center">
-          <Separator />
-        </div>
-        <div className="relative flex justify-center text-xs uppercase">
-          <span className="bg-white px-2 text-gray-500">
-            ou continue com email
-          </span>
-        </div>
-      </div>
-
       <div className="space-y-2">
         <Label htmlFor="email">
           {state?.signinUserError?.email ? (

@@ -27,24 +27,6 @@ test.describe("sign-in form", () => {
     ).toBeVisible();
     await expect(page.getByText("O e-mail é obrigatório.")).toBeHidden();
   });
-
-  test("the Google button does not submit the e-mail form", async ({
-    page,
-  }) => {
-    // Social login is not implemented; the button must not fall back to
-    // submitting the e-mail/password server action.
-    const postRequests: string[] = [];
-    page.on("request", (request) => {
-      if (request.method() === "POST") postRequests.push(request.url());
-    });
-
-    await page.getByRole("button", { name: "Continuar com Google" }).click();
-    // Give a (wrong) form submission time to reach the server.
-    await page.waitForTimeout(1_000);
-
-    expect(postRequests).toEqual([]);
-    await expect(page.getByText("O e-mail é obrigatório.")).toBeHidden();
-  });
 });
 
 test.describe("sign-up form", () => {

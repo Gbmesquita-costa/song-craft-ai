@@ -198,7 +198,7 @@ const Hero = () => {
                     Upload de Música
                   </h3>
                   <p className="text-gray-600 text-sm mb-4">
-                    Arraste qualquer arquivo MP3 ou cole link do YouTube
+                    Arraste um arquivo de áudio (MP3, WAV, M4A, OGG)
                   </p>
                   <div
                     className="bg-white rounded-lg p-4 

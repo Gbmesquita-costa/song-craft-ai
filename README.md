@@ -28,7 +28,7 @@ progresso.
 | Afinador (Modo Prática) | **Implementado**: microfone via Web Audio API e detecção de notas (YIN) no navegador; veja [Afinador](#afinador-em-tempo-real) |
 | Resto do Modo Prática | **Protótipo de UI** (partitura, player, seções, metas e estatísticas usam dados fixos) |
 | Pagamentos | **Não implementado** (o pacote `stripe` está nas dependências, mas não é usado) |
-| Login social (Google etc.) | **Não implementado** (os botões do Google aparecem nas telas de auth, mas não fazem nada) |
+| Login social | **Não implementado** (só login com e-mail e senha) |
 | Lint | ESLint 10 com flat config (`eslint.config.mjs`, regras do `eslint-config-next`) |
 | Testes automatizados | Vitest (unitários) e Playwright (e2e no Chromium); veja [Testes](#testes) |
 | CI/CD | GitHub Actions: checks em todo push/PR para `main` e `staging`; deploy na Vercel **configurado, mas só roda quando os secrets da Vercel existirem**; veja [CI/CD](#cicd) |
