@@ -1,5 +1,7 @@
 # 📚 Documentação Técnica - SongCraft AI
 
+> **Nota de planejamento antigo.** Este documento descreve ideias iniciais e **não** reflete o código atual (por exemplo, não há login com Google, Magenta.js, Stripe, Vercel Blob nem Sentry integrados). O estado real do projeto está no [README](../README.md).
+
 ## 📄 docs/setup.md
 
 ````markdown
@@ -17,7 +19,7 @@
 ### 1. Clone e Configuração Inicial
 
 ```bash
-git clone https://github.com/songcraft-ai/songcraft-ai.git
+git clone https://github.com/Gbmesquita-costa/song-craft-ai.git
 cd songcraft-ai
 npm install
 ```
@@ -832,10 +834,8 @@ export const Outline = () => <Button variant="outline">Outline Button</Button>;
 
 ## Getting Help
 
-- 💬 [Discord Community](https://discord.gg/songcraftai)
-- 📧 [Email Support](mailto:dev@songcraft.ai)
-- 🐛 [GitHub Issues](https://github.com/songcraft-ai/songcraft-ai/issues)
-- 💡 [Discussions](https://github.com/songcraft-ai/songcraft-ai/discussions)
+- 🐛 [GitHub Issues](https://github.com/Gbmesquita-costa/song-craft-ai/issues)
+- 💡 [Discussions](https://github.com/Gbmesquita-costa/song-craft-ai/discussions)
 
 ## Recognition
 
@@ -843,8 +843,6 @@ Contributors are recognized in:
 
 - README contributors section
 - Release notes
-- Discord contributor roles
-- Annual contributor awards
 
 Thank you for helping make music education accessible to everyone! 🎵
 

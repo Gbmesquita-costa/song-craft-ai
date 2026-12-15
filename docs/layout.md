@@ -1,5 +1,7 @@
 # 📁 Estrutura de Documentação - SongCraft AI
 
+> **Nota de planejamento antigo.** Este documento descreve ideias iniciais e **não** reflete o código atual (por exemplo, não há login com Google, Magenta.js, Stripe, Vercel Blob nem Sentry integrados). O estado real do projeto está no [README](../README.md).
+
 ## 🗂️ **Organização da Pasta /docs**
 
 ```
