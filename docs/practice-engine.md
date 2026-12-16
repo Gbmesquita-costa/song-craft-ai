@@ -1,8 +1,11 @@
-# SongCraft practice engine: design (planned)
+# ScoreTime: deterministic score timing engine (planned)
 
 > **Status: planned, not implemented.** Nothing in this document exists in the
 > code yet. The app around it (auth, Postgres, the dashboard prototypes and the
 > YIN tuner) is described in the [README](../README.md).
+
+ScoreTime is a standalone, pure TypeScript library with its own notation, compiler
+and CLI. SongCraft is only its first consumer and test bed.
 
 ## The hard problem
 
@@ -43,7 +46,7 @@ from it deterministically. Concretely, the engine must get these right:
 | **Tempo map** | Tempo marks -> position <-> seconds <-> sample frames. |
 | **Practice scheduler** | Loop a bar range (resolved to specific passes), count-in, tempo ladder (start at a percentage, step up after N clean repetitions, cap at 100%). Tempo or loop changes take effect at the next bar boundary, deterministically. |
 | **Session event log** | Versioned events persisted append-only in Postgres with `(sessionId, seq)` uniqueness; state = `fold(reducer, events)`; snapshot + tail replay. |
-| **Practice UI** | The existing practice screen driven by the engine: a visual cursor and metronome following the timeline (no audio output needed for tests). |
+| **Demo (thin)** | The existing practice screen shows the compiled timeline with a visual cursor driven by a fake clock. It is a demo, not the goal. |
 
 Example of the planned notation (syntax will be specified as part of the work):
 
@@ -82,8 +85,15 @@ database-free.
   - for any event sequence and any crash point, replaying the persisted prefix
     gives exactly the state that was live at that point, and snapshot + tail
     replay equals full replay.
-- **A command-line check.** A script that prints the compiled timeline of a
-  `.scn` file, so any reference output can be reproduced and compared by hand.
+- **Differential testing.** A deliberately naive reference interpreter (a
+  playhead that follows repeat and jump marks bar by bar) must produce the same
+  timeline as the compiler for thousands of randomly generated valid scores.
+- **A command-line check.** `scoretime compile song.scn` prints the compiled
+  timeline, so any reference output can be reproduced and compared by hand.
+
+Success bar: every golden fixture matches exactly; zero property or
+differential failures over 10,000 generated cases per property; zero frame
+drift; replay equals the live state at every crash point.
 
 ## Out of scope
 
